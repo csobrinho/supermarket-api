@@ -6,7 +6,7 @@ require (
 	github.com/google/logger v1.1.2
 	github.com/prometheus/client_golang v1.25.0
 	golang.org/x/exp v0.0.0-20261206190424-7640f1e0f9bf
-	golang.org/x/net v0.63.0
+	golang.org/x/net v0.64.0
 	golang.org/x/oauth2 v0.38.0
 )
 
