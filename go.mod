@@ -5,7 +5,7 @@ go 1.26.0
 require (
 	github.com/google/logger v1.1.2
 	github.com/prometheus/client_golang v1.25.0
-	golang.org/x/exp v0.0.0-20261217223541-e6460879a3b2
+	golang.org/x/exp v0.0.0-20261218171228-6029d4ebe266
 	golang.org/x/net v0.65.0
 	golang.org/x/oauth2 v0.38.0
 )
